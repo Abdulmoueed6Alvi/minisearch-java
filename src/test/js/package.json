@@ -1,0 +1,9 @@
+{
+  "name": "minisearch-java-js-compat",
+  "private": true,
+  "description": "Runs random scenarios in MiniSearch (JavaScript) so the Java tests can compare results.",
+  "type": "module",
+  "dependencies": {
+    "minisearch": "7.3.0"
+  }
+}
