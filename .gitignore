@@ -1,0 +1,5 @@
+target/
+src/test/js/node_modules/
+*.iml
+.idea/
+examples/search-index.json
